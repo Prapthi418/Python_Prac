@@ -75,7 +75,7 @@ def movie_info(title,genre,rating):
     print(title,genre,rating)  
 movie_info("Avatar",genre="Sci-fi",rating=8.5) 
 
-#Default Parameters + Keyword Arguments 
+#Default Parameters + Keyword Arguments 0
 def movie_info(title, genre="Unknown"):
     print(title)
     print(genre) 
